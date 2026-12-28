@@ -44,7 +44,7 @@ readme() {
 
 # WordPress supports PHP 8.5 from 6.9 on; older series stay on PHP 8.3
 base() {
-    if [ "$1" = latest ] || at_least "$1" 6.9; then echo latest; else echo 3.24-php83; fi
+    if [ "$1" = latest ] || at_least "$1" 6.9; then echo latest; else echo 3.25-php83; fi
 }
 
 "$@"

@@ -30,6 +30,6 @@ check readme     "$(echo "$VERSIONS" | sh tags.sh readme)" '- `7.1.3`, `7.1`, `7
 - `6.7.10`, `6.7`'
 check series     "$(echo "$VERSIONS" | sh tags.sh series | tr '\n' ' ')" "7.1.3 7.0.4 6.9.4 6.8 6.7.10 "
 check base-new   "$(sh tags.sh base 6.9.4)"  "latest"
-check base-old   "$(sh tags.sh base 6.8.11)" "3.24-php83"
+check base-old   "$(sh tags.sh base 6.8.11)" "3.25-php83"
 check base-main  "$(sh tags.sh base latest)" "latest"
 echo "tags.sh OK"
